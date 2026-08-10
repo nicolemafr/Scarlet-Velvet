@@ -1,0 +1,371 @@
+@import url('https://fonts.googleapis.com/css2?family=New+Rocker&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    margin-top: 80px;
+}
+
+.header {
+    background-color: #330208;
+    display: flex;
+    width: 100%;
+    padding: 12px;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    cursor: pointer;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+
+    img {
+        height: 70px;
+    }
+}
+
+body {
+    background-color: #121212;
+    color: white;
+
+
+}
+
+.titulo {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+    color: #5F0000;
+    font-size: 50px;
+}
+
+
+.abas {
+    background-color: #330208;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-right: 15px;
+
+    >img {
+        width: 100px;
+        margin-right: 80px;
+    }
+}
+
+.aba {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-weight: 700;
+    color: #ffffff;
+    gap: 20px;
+    font-size: larger;
+
+    &:hover {
+        color: #92334B;
+        transition: 0.5s;
+        text-decoration: underline;
+        display: flex;
+        align-items: center;
+
+    }
+}
+
+.titulo {
+    color: #75162E;
+}
+
+.ativo {
+    color: #92334B;
+}
+
+.tatuadores {
+    background-color: #121212;
+    display: flex;
+    margin-top: 40px;
+    padding: 10px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 110px;
+    flex-wrap: wrap;
+
+    justify-content: center;
+    /*  */
+    /*  */
+    /*  */
+
+
+
+}
+
+.tatuador {
+    width: 350px;
+    border: solid 3px #5F0000;
+    border-radius: 20px;
+    cursor: default;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    align-items: center;
+    padding: 10px;
+
+
+    &:hover {
+        transform: scale(1.07);
+        box-shadow: #270109 0px 22px 70px 4px;
+        transition: 0.5s;
+    }
+
+
+
+    h1 {
+        color: #c3c3c3;
+
+        font-weight: 500;
+        font-size: 40px;
+        margin-top: 20px;
+        font-weight: 400;
+        font-family: "New Rocker", system-ui;
+    }
+
+
+    >img {
+        width: 255px;
+        height: 225px;
+        border-radius: 20px;
+        transition: 0.4s ease;
+        cursor: default;
+
+
+
+    }
+
+
+
+
+}
+
+
+
+.info {
+    color: #ffffff;
+    margin-top: 20px;
+    gap: 50px;
+    font-family: 'Poppins',
+        sans-serif;
+    font-weight: 500;
+
+    h1 {
+        color: #ffffff;
+    }
+
+    p {
+        height: 40px;
+        text-align: center;
+        font-weight: 500;
+        color: #dfdfdf;
+    }
+}
+
+.botoes {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 20px;
+    cursor: pointer;
+
+    a {
+        text-decoration: none;
+        font-weight: 600;
+        font-size: larger;
+        display: flex;
+        gap: 12px;
+        color: rgb(255, 255, 255);
+        align-items: center;
+        justify-content: center;
+        background-color: #3A000C;
+        border: 0;
+        border-radius: 14px;
+        padding: 8px;
+        font-weight: 600;
+        font-size: larger;
+        color: #ffffff;
+
+        >img {
+            width: 30px;
+            align-self: flex-start;
+        }
+
+        &:hover {
+            background-color: #550B18;
+            transition: 0.5s;
+            cursor: pointer;
+        }
+    }
+}
+
+
+.estilo {
+    color: #5F0000;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+
+
+}
+
+
+.rodape-grande {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+
+}
+
+.rodape {
+    height: 250px;
+    display: flex;
+    margin-top: 60px;
+    font-family: "Montserrat", sans-serif;
+    justify-content: center;
+    align-items: center;
+    background-color: #330208;
+    border-top: solid #ffffff;
+    justify-content: space-evenly;
+
+}
+
+.logo-rev {
+
+    gap: 40px;
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+    gap: 10px;
+    width: 300px;
+
+
+    >h1 {
+
+        flex-direction: column;
+        font-size: 15px;
+        color: #908f8f;
+        width: 210px;
+        text-align: center;
+        color: #ffffff;
+        font-weight: 300px;
+        font-family: "Montserrat", sans-serif;
+    }
+
+    img {
+        width: 350px;
+        margin-left: -12px;
+    }
+
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 7px;
+    color: #ffffff;
+    width: 300px;
+    font-family: "Montserrat", sans-serif;
+
+
+
+    >a {
+        font-weight: 500px;
+        color: #ffffff;
+        margin-top: 20px;
+        cursor: pointer;
+        font-size: small;
+        font-family: "Montserrat", sans-serif;
+
+        &:hover {
+            text-decoration: underline;
+            cursor: pointer;
+        }
+    }
+
+    >h1 {
+        font-weight: 300px;
+        flex-direction: column;
+        font-size: large;
+        font-family: "Montserrat", sans-serif;
+
+    }
+
+}
+
+.contato {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: #ffffff;
+    gap: 7px;
+    width: 300px;
+    font-family: "Montserrat", sans-serif;
+
+    >h1 {
+        font-weight: 300px;
+        flex-direction: column;
+        font-size: large;
+        font-family: "Montserrat", sans-serif;
+    }
+
+
+    >p {
+        font-weight: 500px;
+        color: #ffffff;
+        margin-top: 20px;
+        font-size: small;
+
+        &:hover {
+            text-decoration: underline;
+            cursor: default;
+        }
+
+        font-family: "Montserrat",
+        sans-serif;
+
+    }
+
+
+}
+
+.linha2 {
+    border-top: solid #ffffff;
+    height: 80px;
+    background-color: #330208;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    h1 {
+        font-size: 12px;
+        color: #ffffff;
+        width: 370px;
+        text-align: center;
+        font-family: "Montserrat", sans-serif;
+    }
+}
